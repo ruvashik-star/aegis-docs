@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([[534],{87:e=>{e.exports=JSON.parse('{"title":"Vless","slug":"/category/vless","permalink":"/en/category/vless","navigation":{"previous":{"title":"XKeen","permalink":"/en/installation/router/keenetic/xkeen"},"next":{"title":"Overview","permalink":"/en/installation/vless/ios/"}}}')}}]);
